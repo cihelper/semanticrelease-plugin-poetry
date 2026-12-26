@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.4](https://github.com/cihelper/semanticrelease-plugin-poetry/compare/v2.0.3...v2.0.4) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update execa to v10 ([6afdf57](https://github.com/cihelper/semanticrelease-plugin-poetry/commit/6afdf5783ae3d193b12558771f28414bba082e44))
+
 ## [2.0.3](https://github.com/cihelper/semanticrelease-plugin-poetry/compare/v2.0.2...v2.0.3) (2025-10-27)
 
 ### Bug Fixes
